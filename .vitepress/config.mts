@@ -74,7 +74,8 @@ export default defineConfig({
             ] },
             { text: 'Debug', collapsed: true, items: [
               { text: '简介', link: '/PYRo-uCtrl-Unity/Debug/intro' },
-            ] },
+            
+              { text: 'EDT', link: '/PYRo-uCtrl-Unity/Debug/EDT' },] },
             { text: 'Device', collapsed: true, items: [
               { text: '简介', link: '/PYRo-uCtrl-Unity/Device/intro' },
               { text: 'IMU 相关', link: '/PYRo-uCtrl-Unity/Device/BMI088' },
@@ -98,8 +99,10 @@ export default defineConfig({
         {text: '简介', link: '/Course/embedded/intro'},
         {text: '第三方库', collapsed: true, items: [
           {text: 'CMSIS DSP库', link: '/Course/embedded/third_party/cmsis_dsp'},
+          {text: 'SEGGER RTT库', link: '/Course/embedded/third_party/rtt'},
         ]},
         {text: '开发工具', collapsed: true, items: [
+          {text: 'CLion调试插件 (EDT)', link: '/Course/embedded/dev_tools/clion_plugin'},
           {text: 'Vscode工作流', collapsed: true, items: [
             {text: '简介', link: '/Course/embedded/dev_tools/vscode/intro'},
             {text: 'Debug配置与教学', link: '/Course/embedded/dev_tools/vscode/debug'},
